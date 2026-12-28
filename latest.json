@@ -7,7 +7,7 @@
   "changelog": [
     "## 五菱车控 2.0.17",
     "- 更新接口迁移到新仓库 wuling-phone-update（检查更新主源、加速镜像、jsDelivr 与 GitHub API 兜底全部换新）",
-    "- 旧仓库 wuling-update 已改名为 wuling-phone-update，本版起不再依赖旧地址",
+    "- 旧仓库已改名为 wuling-phone-update，本版起不再依赖旧地址",
     "- 其他功能不变"
   ]
 }
