@@ -1,13 +1,14 @@
 {
-  "versionCode": 1,
-  "versionName": "2.0.15",
-  "url": "https://github.com/1019188262/wuling-update/releases/download/v2.0.15/wuling-update_2.0.15.apk",
-  "md5": "609588fbfd844fd1885510664b3ec2d7",
+  "versionCode": 2,
+  "versionName": "2.0.16",
+  "url": "https://github.com/1019188262/wuling-update/releases/download/v2.0.16/wuling-update_2.0.16.apk",
+  "md5": "d3959022a480d4f783a734e76e903399",
   "size": 37364445,
   "changelog": [
-    "## 五菱车控 2.0.15",
-    "- 断网时 1 秒静默刷新不再反复弹错误提示",
-    "- 本地钥匙参数缺失会自动补拉（30 秒节流）",
-    "- 没网也能蓝牙开锁上锁、无感控车"
+    "## 五菱车控 2.0.16",
+    "- 无感解锁发出即记账，车已解锁不再重复执行",
+    "- 车端拒绝才回退状态，超时无回调不回退",
+    "- 手动解锁与补发同走一套去重",
+    "- 上锁同理，避免重复上锁"
   ]
 }
