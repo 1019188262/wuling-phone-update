@@ -1,13 +1,13 @@
 {
   "versionCode": 1,
-  "versionName": "2.0.14",
-  "url": "https://github.com/1019188262/wuling-update/releases/download/v2.0.14/wuling-update_2.0.14.apk",
-  "md5": "2f5cb133be0aeb3d2c605bb1a49c0a97",
+  "versionName": "2.0.15",
+  "url": "https://github.com/1019188262/wuling-update/releases/download/v2.0.15/wuling-update_2.0.15.apk",
+  "md5": "609588fbfd844fd1885510664b3ec2d7",
   "size": 37364445,
   "changelog": [
-    "## 五菱车控 2.0.14",
-    "- 车况 1 秒静默刷新，桌面小部件与灵动岛跟着更新",
-    "- 充电状态补齐：充电中 / 已插枪 / 停放中",
-    "- 蓝牙自动重连 1 秒一巡检，扫描兜底 3 秒"
+    "## 五菱车控 2.0.15",
+    "- 断网时 1 秒静默刷新不再反复弹错误提示",
+    "- 本地钥匙参数缺失会自动补拉（30 秒节流）",
+    "- 没网也能蓝牙开锁上锁、无感控车"
   ]
 }
