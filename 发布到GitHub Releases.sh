@@ -9,7 +9,7 @@
 #   1. 安装 GitHub CLI：https://cli.github.com/
 #   2. 登录：gh auth login
 #   3. 仓库地址通过 WULING_REPO 传入，例如：
-#      WULING_REPO=你的用户名/wuling-update
+#      WULING_REPO=你的用户名/wuling-phone-update
 #
 # 脚本会：
 #   - 自动读取 APK 版本号
@@ -33,7 +33,7 @@ command -v gh >/dev/null 2>&1 || {
   exit 1
 }
 [ -n "$REPO" ] || {
-  echo "请设置 WULING_REPO，例如：WULING_REPO=你的用户名/wuling-update"
+  echo "请设置 WULING_REPO，例如：WULING_REPO=你的用户名/wuling-phone-update"
   exit 1
 }
 
