@@ -1,14 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "2.0.16",
-  "url": "https://github.com/1019188262/wuling-update/releases/download/v2.0.16/wuling-update_2.0.16.apk",
-  "md5": "d3959022a480d4f783a734e76e903399",
+  "versionCode": 3,
+  "versionName": "2.0.17",
+  "url": "https://github.com/1019188262/wuling-phone-update/releases/download/v2.0.17/wuling-phone-update_2.0.17.apk",
+  "md5": "e7fb511c2e47b084542e86e9197cddea",
   "size": 37364445,
   "changelog": [
-    "## 五菱车控 2.0.16",
-    "- 无感解锁发出即记账，车已解锁不再重复执行",
-    "- 车端拒绝才回退状态，超时无回调不回退",
-    "- 手动解锁与补发同走一套去重",
-    "- 上锁同理，避免重复上锁"
+    "## 五菱车控 2.0.17",
+    "- 更新接口迁移到新仓库 wuling-phone-update（检查更新主源、加速镜像、jsDelivr 与 GitHub API 兜底全部换新）",
+    "- 旧仓库 wuling-update 已改名为 wuling-phone-update，本版起不再依赖旧地址",
+    "- 其他功能不变"
   ]
 }
