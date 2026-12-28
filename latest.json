@@ -1,13 +1,14 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.17",
-  "url": "https://github.com/1019188262/wuling-phone-update/releases/download/v2.0.17/wuling-phone-update_2.0.17.apk",
-  "md5": "e7fb511c2e47b084542e86e9197cddea",
+  "versionCode": 4,
+  "versionName": "2.0.18",
+  "url": "https://github.com/1019188262/wuling-phone-update/releases/download/v2.0.18/wuling-phone-update_2.0.18.apk",
+  "md5": "8cc5c2b84c5fa7539bb26280e0580cba",
   "size": 37364445,
   "changelog": [
-    "## 五菱车控 2.0.17",
-    "- 更新接口迁移到新仓库 wuling-phone-update（检查更新主源、加速镜像、jsDelivr 与 GitHub API 兜底全部换新）",
-    "- 旧仓库已改名为 wuling-phone-update，本版起不再依赖旧地址",
+    "## 五菱车控 2.0.18",
+    "- 地图页地址卡随车辆坐标自动更新：移动超过 200 米或距上次解析超过 10 分钟，自动重新反查地址，不再一直停在旧地址",
+    "- 地址卡右侧新增「重新解析」按钮，点一下立即按当前坐标刷新",
+    "- 解析过程中显示「更新中…」，旧地址继续可读，不阻塞地图操作",
     "- 其他功能不变"
   ]
 }
