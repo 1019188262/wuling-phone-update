@@ -1,13 +1,13 @@
 {
   "versionCode": 1,
-  "versionName": "2.0.13",
-  "url": "https://github.com/1019188262/wuling-update/releases/download/v2.0.13/wuling-update_2.0.13.apk",
-  "md5": "acc2672346d3f4420439aa0bb1cf3ec6",
+  "versionName": "2.0.14",
+  "url": "https://github.com/1019188262/wuling-update/releases/download/v2.0.14/wuling-update_2.0.14.apk",
+  "md5": "2f5cb133be0aeb3d2c605bb1a49c0a97",
   "size": 37364445,
   "changelog": [
-    "## 五菱车控 2.0.13",
-    "- 蓝牙钥匙的 RSSI 阈值与稳定时长改为拖动即保存，不用再点「保存阈值」",
-    "- 去掉「保存阈值」按钮，改为「调整后自动保存」",
-    "- 其余保持 2.0.12：无离线蓝牙入口、登录态严格判定、无限静默续期"
+    "## 五菱车控 2.0.14",
+    "- 车况 1 秒静默刷新，桌面小部件与灵动岛跟着更新",
+    "- 充电状态补齐：充电中 / 已插枪 / 停放中",
+    "- 蓝牙自动重连 1 秒一巡检，扫描兜底 3 秒"
   ]
 }
