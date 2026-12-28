@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "2.0.12",
+  "url": "https://github.com/1019188262/wuling-update/releases/download/v2.0.12/wuling-update_2.0.12.apk",
+  "md5": "7a942570ef1c328af6bb148d333f2e3f",
+  "size": 37364445,
+  "changelog": [
+    "## 五菱车控 2.0.12",
+    "- 登录页去掉「离线蓝牙钥匙（不登录也能开锁）」入口，没登录只能登录，不做任何本地开锁",
+    "- 其余保持 2.0.11：登录态严格判定 + 无限静默续期、检查更新走 latest.json 多源"
+  ]
+}

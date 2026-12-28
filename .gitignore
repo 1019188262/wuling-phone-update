@@ -1,0 +1,32 @@
+# 本地配置：含五菱账号/接口密钥，绝不提交
+local.properties
+local.properties.example.bak
+
+# 签名密钥
+*.jks
+*.keystore
+keystore/
+
+# 构建产物
+build/
+app/build/
+wear/build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+*.ap_
+*.idsig
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE / 系统
+.idea/
+*.iml
+.DS_Store
+
+# 激活码生成器仅保留在本机，不进入源码仓库
+tools/activation-gen.html
+__pycache__/
+*.pyc
