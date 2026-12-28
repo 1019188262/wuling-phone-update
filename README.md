@@ -1,1 +1,1 @@
-# 五菱车控 GitHub Releases 更新源
+# 五菱车控 · 手机端 GitHub Releases 更新源
