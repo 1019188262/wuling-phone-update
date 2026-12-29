@@ -1,14 +1,14 @@
 {
-  "versionCode": 4,
-  "versionName": "2.0.18",
-  "url": "https://github.com/1019188262/wuling-phone-update/releases/download/v2.0.18/wuling-phone-update_2.0.18.apk",
-  "md5": "8cc5c2b84c5fa7539bb26280e0580cba",
+  "versionCode": 5,
+  "versionName": "2.0.19",
+  "url": "https://github.com/1019188262/wuling-phone-update/releases/download/v2.0.19/wuling-phone-update_2.0.19.apk",
+  "md5": "98621f021469f57b683ccc512514712c",
   "size": 37364445,
   "changelog": [
-    "## 五菱车控 2.0.18",
-    "- 地图页地址卡随车辆坐标自动更新：移动超过 200 米或距上次解析超过 10 分钟，自动重新反查地址，不再一直停在旧地址",
-    "- 地址卡右侧新增「重新解析」按钮，点一下立即按当前坐标刷新",
-    "- 解析过程中显示「更新中…」，旧地址继续可读，不阻塞地图操作",
+    "## 五菱车控 2.0.19",
+    "- 新增「行驶中」状态：首页、详情页、桌面小部件、保活通知都会显示，不再一律标成「停放中」",
+    "- 判定：车端有车速就按车速（≥3km/h）；没下发时按 D/R 挡 + 坐标位移，停车等灯和挂 D 挡停着不会误判",
+    "- 充电中 / 已插枪 的优先级高于行驶中",
     "- 其他功能不变"
   ]
 }
